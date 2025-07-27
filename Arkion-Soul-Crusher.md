@@ -1,21 +1,21 @@
-### Arkion Soul Crusher
+### 阿尔基翁 - 灵魂粉碎者
 ![Soul Crusher](https://github.com/Monster-Train-2-Modding-Group/MoreBosses-Reloaded/blob/main/MoreBosses-Reloaded.Plugin/textures/SIN_Boss_Level3Rage_Titan.png)
 
-#### Description
-A variant of Arkion who when killing one of your units applies Dazed 1 to your units.
+#### 描述
+一种阿尔基翁的形态，会在杀戮时对你的单位施加眩晕 1。
 
-#### Stats
+#### 面板
 
-Covenant #| Attack | Health
+契约等级 | 攻击力 | 生命值
 ----------|--------|--------
 0         | 9      | 425
 1         | 9      | 625
 4         | 9      | 725
 8         | 9      | 825
 
-Titan Trial
+泰坦试炼
 
-Covenant #| Attack  | Health
+契约等级 | 攻击力 | 生命值
 ----------|---------|--------
 0         | 15      | 425
 1         | 15      | 625
@@ -23,30 +23,30 @@ Covenant #| Attack  | Health
 8         | 15      | 825
 
 
-#### Battle
+#### 战斗波次
 
-This fight is a mix of all 3 Arkion Variants, with the Chosen unit being a new Chosen enemy Chosen Champion.
-Wave information shows Covenant 10 stats.
+这个战斗波次融合了 3 种现有阿尔基翁形态的战斗波次，并且神选敌人改为一个新敌人：神选勇者。  
+波次信息显示为契约 10 的信息。
 
-Wave # | Position 1	            | Position 2              | Position 3              | Position 4
--------|----------------------------|-------------------------|-------------------------|--------------
-Wave 1 | Forsaken                   | Forsaken                | Forsaken                | Forsaken
-Wave 2 | Chosen Champion            | Ominous Acolyte (cov2+) | Lurking Miscreant       |
-Wave 3 | Flagellant                 | Fallen Champion         | Ominous Acolyte (cov2+) |
-Wave 4 | Cowering Sycophant         | Flagellant              | Lurking Miscreant       |
-Wave 5 | Chosen Champion            | Ominous Acolyte         |                         |
-Wave 6 | Cowering Sycophant (cov2+) | Arkion                  |                         |
+波次   | 位置 1	                | 位置 2              | 位置 3            | 位置 4
+-------|-----------------------|---------------------|-------------------|--------------
+波次 1 | 被遗忘者               | 被遗忘者            | 被遗忘者           | 被遗忘者
+波次 2 | 神选勇者               | 不详侍从（契约 2+） | 潜伏的异端          |
+波次 3 | 苦修者                 | 阵亡的勇者          | 不详侍从（契约 2+） |
+波次 4 | 畏缩的追随者           | 苦修者              | 潜伏的异端          |
+波次 5 | 神选勇者               | 不详侍从            |                    |
+波次 6 | 畏缩的追随者（契约 2+） | 阿尔基翁            |                    |
 
-#### New Enemies
+#### 新敌人
 
-Chosen Champion.
-Resolve: Gain Rage 3
+神选勇者
+结算：获得狂怒 3。
 
-#### Sin: Soul Crusher
-Arkion has Slay: Apply Dazed 1 to units.
+#### 标准战斗效果：灵魂粉碎者
+阿尔基翁获得“杀戮：对本层你的单位施加眩晕 1。”
 
-#### Titan Trial: Soul Crusher II
-Arkion has Slay: Apply Dazed 1 to units. And Arkion has an additional +6 attack.
+#### 泰坦试炼战斗效果：灵魂粉碎者 II
+阿尔基翁获得“杀戮：对本层你的单位施加眩晕 1。”阿尔基翁获得 +6 攻击力。
 
-#### Arkions' Behaviour
-Unchanged. He will still move to random floors.
+#### 阿尔基翁行为
+未更改。依然是移动到随机楼层。
